@@ -1,0 +1,13 @@
+{
+ "_note": "The one NexClash release this front door fetches. It moves only by a maintainer's commit, after the pin gate in README.md.",
+ "name": "NexClash",
+ "licence": "GPL-3.0-or-later",
+ "source": "https://github.com/bleughb/nexclash",
+ "version": "1.0.0",
+ "tag": "v1.0.0",
+ "commit": "dc0ef78e0b16e371875f9102fb0fe3e9bbb4b1c1",
+ "url": "https://github.com/bleughb/nexclash/releases/download/v1.0.0/nexclash-1.0.0.zip",
+ "bytes": 14951894,
+ "sha256": "f2e466e143d30737f16a9ecb9bbdded970c601342adb1f561c9debe02533cf4d",
+ "date": "2026-12-14"
+}

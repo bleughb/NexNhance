@@ -1,2 +1,53 @@
+AI agent: open `AGENTS.md` and follow it.
+
 # Nexhance
-The Front door for the project that brings all your old spectrum sfotware into the modern age!
+
+The front door to [NexClash](https://github.com/bleughb/nexclash): a toolkit that removes colour clash from
+ZX Spectrum games so they play in full colour on the Spectrum Next. Nexhance lets you do a conversion with the
+AI assistant you already use. It holds no toolkit code and no game files: it pins one NexClash release, fetches
+it safely, and hands over to NexClash's own instructions.
+
+## What you need
+- Python 3.10 or newer, and an AI assistant that can read files and run commands on your computer.
+- Your own copy of the game as a snapshot (`.z80`), and a recording (`.rzx`) of you playing it. An emulator
+  that records RZX makes both.
+- Time. An easy game is a few sessions; a hard one is many, and uses a lot of tokens. Nobody has yet measured
+  the cost per stage for a range of assistants.
+
+## Start
+1. Download or clone this repository.
+2. Start your assistant in this folder (not inside the NexClash folder).
+3. Tell it: "Open AGENTS.md and follow it."
+
+It will tell you what it is about to do and ask before every download, install and upload.
+
+## Without an assistant
+1. `python bootstrap.py` shows what would be downloaded; `python bootstrap.py --yes` downloads and checks it.
+2. In the folder it prints, read `README.md`. `python nexclash.py patch MyGame.z80` patches a game NexClash
+   already supports.
+3. To add a new game by hand, follow `CONTRIBUTING.md` there.
+
+## Which assistant?
+See `QUALIFY.md`. Simple stages need less capable (cheaper) assistants than the building stages, and NexClash has
+a short test for each.
+
+## What works where
+- Linux x86-64: everything NexClash needs is bundled or built from bundled sources.
+- Windows: the assembler is fetched from its own project's release after your yes, checked by SHA-256.
+- macOS and ARM Linux: the assembler is built from source after your yes (git, make, a C++ compiler). Nobody has
+  yet run the building stages there.
+- The release zip itself is tried on fresh Ubuntu, Windows and macOS machines at every release. A full new-game
+  conversion started from this front door by an outside assistant has not been done yet.
+
+## Sending your work
+NexClash prepares two zip files and tells you where they go. You send them yourself. Your assistant asks for your
+consent before your game files are uploaded. Game files never go in a pull request or issue.
+
+## For maintainers: moving the pin
+1. Publish the NexClash release; its workflow attaches the zip and `…zip.checksum.json`.
+2. Copy version, tag, commit, url, bytes and sha256 from that file into `PIN.json`.
+3. Pin gate, in a clean folder: `python bootstrap.py --yes --dest SOMEWHERE`, then there
+   `python tools/depcheck.py --selfcheck`, `python tools/runner.py --selfcheck`, `python tools/tiercheck.py --selfcheck`.
+4. Commit `PIN.json`. Only the current pin is supported.
+
+Licence: GPL-3.0-or-later. See `NOTICE.md`.
