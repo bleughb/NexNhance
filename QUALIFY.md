@@ -27,8 +27,10 @@ The assistant stops, writes the state to `RESUME.md` in the game's work folder, 
 reached and which tier the next stage needs. Start a more capable assistant on that stage with the same folder.
 
 ## What is not yet known
-First trial, 2026-12-14, NexClash 1.0.0: a small, a mid and two large models each passed all three tasks at the
-first attempt, in one to five minutes a task. So today a pass shows an assistant can follow the instructions and
-use the tools; it does not yet show that it can finish the building stages, and a fail is the more useful
-result. Harder tasks are planned. NexClash's own checks (stage exit tests, self-tests, the maintainers'
+Two trials, 2026-12-14. On the first tasks and again on the harder tasks in NexClash 1.0.1, a small, a mid and two
+large models each passed all three tiers at the first attempt; they differed only in effort (2 to 9 minutes, the
+smallest writing six to nine times as much). So a pass is a floor, not a ranking: it shows an assistant has each
+skill once, not that it can hold a conversion of several hours together, and a fail is the more useful result.
+In a first conversion trial with NexClash 1.0.0 all four stopped, correctly, at the first stage's coverage check;
+none has yet reached a building stage. NexClash's own checks (stage exit tests, self-tests, the maintainers'
 re-verification) are the safety net whatever tier is claimed.
