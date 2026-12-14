@@ -1,0 +1,18 @@
+# Nexhance holds no game files, no toolkit copy and no work folders.
+*.z80
+*.sna
+*.szx
+*.rzx
+*.tap
+*.tzx
+*.dsk
+*.trd
+*.scl
+*.nex
+*.nxc
+*.nxcr
+*.rom
+*.zip
+work/
+nexhance-work/
+__pycache__/
