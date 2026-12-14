@@ -43,6 +43,34 @@ a short test for each.
 NexClash prepares two zip files and tells you where they go. You send them yourself. Your assistant asks for your
 consent before your game files are uploaded. Game files never go in a pull request or issue.
 
+## Third-party software
+NexClash stands on other people's work. With thanks to each:
+
+| Software | By | Licence | Used for |
+|---|---|---|---|
+| [Python](https://www.python.org/) | Python Software Foundation | PSF-2.0 | runs everything |
+| [SkoolKit](https://skoolkit.ca) | Richard Dymond | GPL-3.0-or-later | snapshots, ROM, Z80 emulation |
+| [Pillow](https://github.com/python-pillow/Pillow) | Jeffrey 'Alex' Clark and contributors | MIT-CMU | colour sheets, previews |
+| [NumPy](https://github.com/numpy/numpy) | NumPy Developers | BSD-3-Clause | some games' builds and checks |
+| [jsonschema](https://github.com/python-jsonschema/jsonschema) | Julian Berman | MIT | checks the contributor recipe file |
+| [filelock](https://github.com/tox-dev/filelock) | Bernat Gabor (tox-dev) | MIT | one writer at a time for shared files |
+| [NXC](https://github.com/jattree/nxc) | jattree | GPL-3.0 | the `.nxc` patch format, packager and loader |
+| [ZX0](https://github.com/einar-saukas/ZX0) | Einar Saukas | BSD-3-Clause | compression inside the `.nxc` patch |
+| [sjasmplus](https://github.com/z00m128/sjasmplus) | z00m128 and contributors | BSD-3-Clause | assembles the Z80N hook code |
+| [Git](https://git-scm.com/) | The Git project | GPL-2.0-only | contribution flow (maintainers) |
+| [GitHub CLI](https://cli.github.com/) | GitHub | MIT | pull requests (maintainers) |
+| [Ruff](https://github.com/astral-sh/ruff) | Astral Software Inc. | MIT | code checks (maintainers) |
+| [PyPy](https://www.pypy.org/) | The PyPy Team | MIT | optional: faster survey runs |
+| [Fuse](https://fuse-emulator.sourceforge.net/) | Philip Kendall and the Fuse team | GPL-2.0-or-later | optional: recording a playthrough |
+| [CSpect](https://mdf200.itch.io/cspect) | Mike Dailly | freeware | optional: trying a build before hardware |
+| [MAME](https://www.mamedev.org/) | The MAME Development Team | GPL-2.0 | optional: trying a build |
+| [JNext](https://github.com/jorgegv/jnext) | Jorge Gonzalez Villalonga | GPL-3.0 | optional: play-through checks of a build |
+| [Ghostscript and GhostPCL](https://ghostscript.com/) | Artifex Software, Inc. | AGPL-3.0 or commercial | optional: rendering printer output |
+
+A C compiler (such as [GCC](https://gcc.gnu.org/) or [Clang](https://clang.llvm.org/)) builds ZX0 once. Only the NXC
+packager, ZX0 and sjasmplus are bundled with NexClash; the rest you install yourself. The exact versions and licence
+texts are in NexClash: `docs/DEPENDENCIES.md` and `THIRD-PARTY-NOTICES`. None of it is in this repository.
+
 ## For maintainers: moving the pin
 1. Publish the NexClash release; its workflow attaches the zip and `…zip.checksum.json`.
 2. Copy version, tag, commit, url, bytes and sha256 from that file into `PIN.json`.
