@@ -31,6 +31,6 @@ Two trials, 2026-12-14. On the first tasks and again on the harder tasks in NexC
 large models each passed all three tiers at the first attempt; they differed only in effort (2 to 9 minutes, the
 smallest writing six to nine times as much). So a pass is a floor, not a ranking: it shows an assistant has each
 skill once, not that it can hold a conversion of several hours together, and a fail is the more useful result.
-In a first conversion trial with NexClash 1.0.0 all four stopped, correctly, at the first stage's coverage check;
-none has yet reached a building stage. NexClash's own checks (stage exit tests, self-tests, the maintainers'
+In a first conversion trial with NexClash 1.0.0 all four stopped, correctly, at the first stage's coverage check
+(since 1.0.2 a report, not a stop); none has yet reached a building stage. NexClash's own checks (stage exit tests, self-tests, the maintainers'
 re-verification) are the safety net whatever tier is claimed.
