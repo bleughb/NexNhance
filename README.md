@@ -54,7 +54,7 @@ NexClash stands on other people's work. With thanks to each:
 | [NumPy](https://github.com/numpy/numpy) | NumPy Developers | BSD-3-Clause | some games' builds and checks |
 | [jsonschema](https://github.com/python-jsonschema/jsonschema) | Julian Berman | MIT | checks the contributor recipe file |
 | [filelock](https://github.com/tox-dev/filelock) | Bernat Gabor (tox-dev) | MIT | one writer at a time for shared files |
-| [NXC](https://github.com/jattree/nxc) | jattree | GPL-3.0 | the `.nxc` patch format, packager and loader |
+| [NXC](https://github.com/jattree/nxc) | Jon Attree | GPL-3.0 | the `.nxc` patch format, packager and loader |
 | [ZX0](https://github.com/einar-saukas/ZX0) | Einar Saukas | BSD-3-Clause | compression inside the `.nxc` patch |
 | [sjasmplus](https://github.com/z00m128/sjasmplus) | z00m128 and contributors | BSD-3-Clause | assembles the Z80N hook code |
 | [Git](https://git-scm.com/) | The Git project | GPL-2.0-only | contribution flow (maintainers) |
@@ -62,6 +62,7 @@ NexClash stands on other people's work. With thanks to each:
 | [Ruff](https://github.com/astral-sh/ruff) | Astral Software Inc. | MIT | code checks (maintainers) |
 | [PyPy](https://www.pypy.org/) | The PyPy Team | MIT | optional: faster survey runs |
 | [Fuse](https://fuse-emulator.sourceforge.net/) | Philip Kendall and the Fuse team | GPL-2.0-or-later | optional: recording a playthrough |
+| OverSpec | Jon Attree | its own terms | optional: emulating and trying a game or a build |
 | [CSpect](https://mdf200.itch.io/cspect) | Mike Dailly | freeware | optional: trying a build before hardware |
 | [MAME](https://www.mamedev.org/) | The MAME Development Team | GPL-2.0 | optional: trying a build |
 | [JNext](https://github.com/jorgegv/jnext) | Jorge Gonzalez Villalonga | GPL-3.0 | optional: play-through checks of a build |
