@@ -13,6 +13,4 @@
 *.nxcr
 *.rom
 *.zip
-work/
-nexhance-work/
 __pycache__/

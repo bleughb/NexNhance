@@ -26,4 +26,4 @@ Then wait for a yes.
 > Your code contribution is GPL-3.0-or-later. I will stop and tell you if the game is unsuitable, or if the next
 > stage needs a more capable assistant than I am.
 >
-> Shall I start, and may I download NexClash now?
+> Shall I start? The first thing I will show you is exactly what I would download, before I download it.
