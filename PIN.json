@@ -3,11 +3,11 @@
  "name": "NexClash",
  "licence": "GPL-3.0-or-later",
  "source": "https://github.com/bleughb/nexclash",
- "version": "1.0.2",
- "tag": "v1.0.2",
- "commit": "5bcc40e001445c6c1ae47dbd3f3a0753305b414e",
- "url": "https://github.com/bleughb/nexclash/releases/download/v1.0.2/nexclash-1.0.2.zip",
- "bytes": 14998319,
- "sha256": "99636bda66891b716fe7f3f8f566264a69a7fed2b639c6cafff17b6ef3f75615",
+ "version": "1.0.3",
+ "tag": "v1.0.3",
+ "commit": "cca42b44f3526f65125391b06f0f2de7f19d1e63",
+ "url": "https://github.com/bleughb/nexclash/releases/download/v1.0.3/nexclash-1.0.3.zip",
+ "bytes": 15000271,
+ "sha256": "331d77f2562b986a1413988c4be03baec68c5591093aa80f3ac9255d3ab7419b",
  "date": "2026-12-15"
 }
