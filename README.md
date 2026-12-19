@@ -77,6 +77,10 @@ A C compiler (such as [GCC](https://gcc.gnu.org/) or [Clang](https://clang.llvm.
 packager, ZX0 and sjasmplus are bundled with NexClash; the rest you install yourself. The exact versions and licence
 texts are in NexClash: `docs/DEPENDENCIES.md` and `THIRD-PARTY-NOTICES`. None of it is in this repository.
 
+## For maintainers: a contribution arrived
+Someone sent you their zips? Follow NexClash's one checklist:
+[docs/MAINTAIN.md "A contribution arrived"](https://github.com/bleughb/nexclash/blob/main/docs/MAINTAIN.md#a-contribution-arrived).
+
 ## For maintainers: moving the pin
 1. Publish the NexClash release; its workflow attaches the zip and `…zip.checksum.json`.
 2. Copy version, tag, commit, url, bytes and sha256 from that file into `PIN.json`.
