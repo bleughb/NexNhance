@@ -1,9 +1,9 @@
-"""Nexhance bootstrap: fetch the one pinned NexClash release, safely. Standard library only.
+"""NexNhance bootstrap: fetch the one pinned NexClash release, safely. Standard library only.
 
     python bootstrap.py                 show what would be downloaded and where. Downloads nothing.
     python bootstrap.py --yes           download it, check size and SHA-256 against PIN.json, unpack. Only after the
                                         user said yes.
-    python bootstrap.py --dest FOLDER   use FOLDER instead of nexhance-work in the home folder (with or without --yes)
+    python bootstrap.py --dest FOLDER   use FOLDER instead of nexnhance-work (or an existing nexhance-work) in the home folder (with or without --yes)
     python bootstrap.py --zip FILE      use a copy of the release zip the user downloaded themselves (no network)
     python bootstrap.py --selftest      made-up zips, no network: the checks refuse what they should
 
@@ -38,8 +38,9 @@ def load_pin(path=None):
 
 
 def destination(pin, dest=None):
-    """The toolkit folder: <work>/nexclash-<version>. Refused: a drive root, inside Nexhance, a path with '..'."""
-    work = dest or os.path.join(os.path.expanduser('~'), 'nexhance-work')
+    """The toolkit folder: <work>/nexclash-<version>. Refused: a drive root, inside NexNhance, a path with '..'."""
+    old = os.path.join(os.path.expanduser('~'), 'nexhance-work')     # the folder's name before the rename to NexNhance
+    work = dest or (old if os.path.isdir(old) else os.path.join(os.path.expanduser('~'), 'nexnhance-work'))
     if '..' in work.replace('\\', '/').split('/'):
         raise Refused('the destination may not contain "..": %s' % work)
     work = os.path.abspath(work)
@@ -47,7 +48,7 @@ def destination(pin, dest=None):
         raise Refused('the destination may not be the root of a drive: %s' % work)
     here = os.path.normcase(HERE) + os.sep
     if (os.path.normcase(work) + os.sep).startswith(here):
-        raise Refused('the destination may not be inside the Nexhance folder: %s' % work)
+        raise Refused('the destination may not be inside the NexNhance folder: %s' % work)
     return work, os.path.join(work, 'nexclash-' + pin['version'])
 
 
@@ -74,7 +75,7 @@ def plan(pin, work, folder):
 
 def download(pin):
     import urllib.request
-    req = urllib.request.Request(pin['url'], headers={'User-Agent': 'nexhance-bootstrap'})
+    req = urllib.request.Request(pin['url'], headers={'User-Agent': 'nexnhance-bootstrap'})
     with urllib.request.urlopen(req, timeout=300) as r:
         return r.read(pin['bytes'] + 1)
 
@@ -185,7 +186,7 @@ def selftest():
             bad.append('the pinned zip was not unpacked as expected')
         if fetch(pin, work, folder, get=lambda p: bad.append('downloaded again'))[1] is not None:
             bad.append('an existing copy was not reused')
-        for label, d in (('inside Nexhance', os.path.join(HERE, 'work')), ('a drive root', os.path.abspath(os.sep)),
+        for label, d in (('inside NexNhance', os.path.join(HERE, 'work')), ('a drive root', os.path.abspath(os.sep)),
                          ('a path with ..', os.path.join(t, '..', 'x'))):
             try:
                 destination(pin, d)

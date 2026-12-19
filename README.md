@@ -1,9 +1,9 @@
 AI agent: open `AGENTS.md` and follow it.
 
-# Nexhance
+# NexNhance
 
 The front door to [NexClash](https://github.com/bleughb/nexclash): a toolkit that removes colour clash from
-ZX Spectrum games so they play in full colour on the Spectrum Next. Nexhance lets you do a conversion with the
+ZX Spectrum games so they play in full colour on the Spectrum Next. NexNhance lets you do a conversion with the
 AI assistant you already use. It holds no toolkit code and no game files: it pins one NexClash release, fetches
 it safely, and hands over to NexClash's own instructions.
 
