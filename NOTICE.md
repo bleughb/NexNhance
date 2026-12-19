@@ -1,7 +1,7 @@
 # Notice
 
-- Nexhance is licensed GPL-3.0-or-later (see `LICENSE`), the same licence as NexClash.
-- NexClash: https://github.com/bleughb/nexclash, GPL-3.0-or-later. Nexhance holds no copy of it. `bootstrap.py`
+- NexNhance is licensed GPL-3.0-or-later (see `LICENSE`), the same licence as NexClash.
+- NexClash: https://github.com/bleughb/nexclash, GPL-3.0-or-later. NexNhance holds no copy of it. `bootstrap.py`
   downloads the release named in `PIN.json` from that project's own release page, after the user's yes.
 - NexClash's dependencies (Python packages, the sjasmplus assembler, ZX0, optional emulators) are not held or
   redistributed here. NexClash lists each with its author, licence and source in `docs/DEPENDENCIES.md`, and

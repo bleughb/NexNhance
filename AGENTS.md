@@ -1,6 +1,6 @@
-# Nexhance: instructions for an AI agent
+# NexNhance: instructions for an AI agent
 
-Nexhance is the front door to NexClash, a toolkit that removes colour clash from ZX Spectrum games for the
+NexNhance is the front door to NexClash, a toolkit that removes colour clash from ZX Spectrum games for the
 Spectrum Next. This folder holds no toolkit and no game files. Your job here is short: tell the user what will
 happen, fetch one pinned NexClash release after their yes, then follow NexClash's own instructions.
 
@@ -18,7 +18,7 @@ happen, fetch one pinned NexClash release after their yes, then follow NexClash'
 1. Say the text of `FIRST_MESSAGE.md` to the user, in their language, complete. Wait for a yes to starting.
    That yes is not yet a yes to the download.
 2. Run `python bootstrap.py`. It downloads nothing: it prints what would be fetched (name, version, licence,
-   source, size, SHA-256) and where it would go. The default place is `nexhance-work` in the user's home folder;
+   source, size, SHA-256) and where it would go. The default place is `nexnhance-work` (an existing `nexhance-work` is still used) in the user's home folder;
    `--dest FOLDER` on this and the next command puts it elsewhere. Show the output to the user and ask the one
    download question: "shall I download it to that folder, or will you?"
 3. Only after a yes: `python bootstrap.py --yes` (with the same `--dest` if one was used). It checks the size and
