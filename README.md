@@ -43,6 +43,11 @@ a short test for each.
 NexClash prepares two zip files and tells you where they go. You send them yourself. Your assistant asks for your
 consent before your game files are uploaded. Game files never go in a pull request or issue.
 
+## Shared ingredients
+What NXC shares between machines (game IDs, cheats by name, credits, art, palettes, fonts, text, music) is in
+`jattree/nxc-common`, private: ask Jon (`jattree`) for access. A conversion does not need it. NexClash's pointer and
+rules: [docs/formats/NXC_COMMON.md](https://github.com/bleughb/nexclash/blob/main/docs/formats/NXC_COMMON.md).
+
 ## Third-party software
 NexClash stands on other people's work. With thanks to each:
 
