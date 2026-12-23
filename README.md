@@ -9,8 +9,9 @@ it safely, and hands over to NexClash's own instructions.
 
 ## What you need
 - Python 3.10 or newer, and an AI assistant that can read files and run commands on your computer.
-- Your own copy of the game as a snapshot (`.z80`), and, if you can, a recording (`.rzx`) of you playing it. An emulator
-  that records RZX makes both. Without a recording the toolkit plays the game itself, which is weaker evidence.
+- Your own copy of the game: best a snapshot (`.z80`), and, if you can, a recording (`.rzx`) of you playing it. An
+  emulator that records RZX makes both. A tape works too, and many disk images: NexClash makes the start snapshot from them
+  (copy-protected disks are refused). Without a recording the toolkit plays the game itself, which is weaker evidence.
 - Time. An easy game is a few sessions; a hard one is many, and uses a lot of tokens. Nobody has yet measured
   the cost per stage for a range of assistants.
 
