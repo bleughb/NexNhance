@@ -25,10 +25,26 @@ happen, fetch one pinned NexClash release after their yes, then follow NexClash'
    SHA-256 against `PIN.json`, unpacks, and prints the NexClash folder. If it refuses, stop and show the user its
    message. Do not work around it.
 4. Open `AGENTS.md` in the NexClash folder it printed and follow it. Run every NexClash command from inside that
-   folder. From there NexClash's instructions are the only ones: its dependency check (installs need their own
-   yes), its stage runner, its hand-in.
+   folder. From there NexClash's instructions are the only ones for the work
+   (the speed tag below still applies): its dependency check (installs need their own yes), its stage runner, its
+   hand-in.
 5. The folder that holds the toolkit folder is the work folder. Each game gets its own folder there, and so do
    scratch and answer files. Nothing of yours goes inside the toolkit folder or this folder.
+
+## Before you build: the speed tag
+Tell the user the game's speed tag before you patch or add it. In the NexClash folder, take the MD5 of their
+snapshot and read `docs/profiles/verified.json`, `snapshots` > that MD5 > `speed` > `text` (an option under
+`variants` has its own). Say it as written: "runs at 0.98 of the original's speed" (the figure as it stands), "full
+speed", or "speed not measured". No entry for their MD5, or no snapshot yet: "speed not measured". Never leave it
+out, never turn it into a better figure, and never refuse a game for it: below 1.00 the game works, but slower than
+the original, which is worse, and better speed is welcome work. `patch` prints it again after the build. A game you
+add yourself has no figure until B2 measures it: then tell them what `python tools/marks.py speed GAME` says.
+
+## After a build: trying it
+No emulator is required: the patch is for the Next. To try it without one, build with `--nex`
+(`python nexclash.py patch MyGame.z80 --nex`), then use OverSpec (`run_overspec.bat` on Windows, or
+`python tools/playtest.py MyGame_sprites.nex`, which needs OverSpec on PATH or named by `NEXCLASH_OVERSPEC`) or
+CSpect (`run_cspect.bat`). Offer this; an install needs its own yes.
 
 ## Which stages can you do?
 After the dependency check and before the first stage, offer the user the short tier tasks of `QUALIFY.md` (in

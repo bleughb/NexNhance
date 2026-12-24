@@ -9,6 +9,8 @@ Then wait for a yes.
 >    size and source first.
 > 2. I check what your computer lacks and list each item with its licence and source. You decide each install.
 > 3. We work in stages: survey, design, build, verify, hand-in. A hard game takes several sessions and many tokens.
+>    Before building I tell you the game's speed tag: "full speed", how much slower it runs than the original (for
+>    example "runs at 0.98 of the original's speed"), or "speed not measured".
 > 4. I will ask you for a snapshot (`.z80`) of your own copy of the game, a recording (`.rzx`) of you playing it
 >    if you have one (without it the toolkit plays the game itself, which is weaker evidence), and one decision about how the figures should look, which only you make.
 >

@@ -24,9 +24,23 @@ It will tell you what it is about to do and ask before every download, install a
 
 ## Without an assistant
 1. `python bootstrap.py` shows what would be downloaded; `python bootstrap.py --yes` downloads and checks it.
-2. In the folder it prints, read `README.md`. `python nexclash.py patch MyGame.z80` patches a game NexClash
+2. In the folder it prints, read `README.md`, then `docs/GUIDE.md`. `python nexclash.py patch MyGame.z80` patches a game NexClash
    already supports.
 3. To add a new game by hand, follow `CONTRIBUTING.md` there.
+
+## Speed
+Some converted games run slower than the original. Each build carries a speed tag: "full speed", "runs at 0.98 of
+the original's speed" (with its own figure), or "speed not measured". Your assistant tells you before building. A game
+below 1.00 is not refused; making it faster is welcome work. NexClash's `STATUS.md` lists the tag per game.
+
+## Games and software
+- [Which games are supported](https://github.com/bleughb/nexclash/blob/main/GAMES.md)
+- [All the software you need, or may want](https://github.com/bleughb/nexclash/blob/main/docs/SOFTWARE.md)
+
+## Trying it without a Next
+No emulator is required to make the patch. To see it run on your computer, add `--nex` to the `patch` command and use
+OverSpec (`run_overspec.bat`, `tools/playtest.py` in the NexClash folder) or CSpect (`run_cspect.bat`). Install the
+emulator yourself; neither is bundled.
 
 ## Which assistant?
 See `QUALIFY.md`. Simple stages need less capable (cheaper) assistants than the building stages, and NexClash has
