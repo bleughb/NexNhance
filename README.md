@@ -2,6 +2,10 @@ AI agent: open `AGENTS.md` and follow it.
 
 # NexNhance
 
+If you want ready made patches, see [NXC](https://github.com/jattree/nxc/tree/main )
+
+IF you want to make your own patches, or alter colours, you're in the right place....
+
 The front door to [NexClash](https://github.com/bleughb/nexclash): a toolkit that removes colour clash from
 ZX Spectrum games so they play in full colour on the Spectrum Next. NexNhance lets you do a conversion with the
 AI assistant you already use. It holds no toolkit code and no game files: it pins one NexClash release, fetches
