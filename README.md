@@ -2,7 +2,7 @@ AI agent: open `AGENTS.md` and follow it.
 
 # NexNhance
 
-If you want ready made patches, see [NXC](https://github.com/jattree/nxc/tree/main )
+If you want ready made patches, A fantastic installer and user interface that works over multiple platforms, see [NXC](https://github.com/jattree/nxc/tree/main )
 
 IF you want to make your own patches, or alter colours, you're in the right place....
 
