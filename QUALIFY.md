@@ -7,8 +7,9 @@ work, not any product or vendor. A tier is a floor: a higher tier can do the low
 |---|---|---|
 | Operator | follows printed steps, runs commands, reports their results exactly | A0 survey, B3 prove and hand in |
 | Analyst | reads tool output and notes, weighs options, writes the one design question | A1 design |
-| Builder | writes Z80N machine code and a Python checker, debugs against a trace | B1 hooks, B2 verifier |
+| Builder | writes Z80N machine code and a Python checker, debugs against a trace | B1 hooks, B2 verifier; for an alpha, AL |
 
+An alpha is the short way: three stages (A0, A1, AL) and far fewer checks. The game is then marked as experimental.
 The stage runner prints the tier each stage needs. Stages are separate sessions with their state in the game's
 work folder, so one person can use a cheaper assistant for Operator stages and a stronger one for Builder stages.
 
